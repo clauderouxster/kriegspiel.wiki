@@ -62,9 +62,7 @@ Il ne faut pas hésiter à abandonner la session en cours et en démarrer une no
 L'implantation des combats et des déplacements a été particulièrement fastidieuse. En particulier, la boucle principale dans la fonction _gameLoop_ s'est révélé très lente. J'ai alors proposé à la machine d'implanter les déplacements et les combats sous la forme de fonction asynchrone, ce à quoi le LLM a répondu que c'était une super idée... Mais il ne l'a implantée. Il a juste rajouté un paramètre pour réduire la vérification des combats à un test toutes les 10s.
 Ce qui est intéressant, c'est que j'ai cru qu'il avait implanté le mécanisme de fonctions asynchrones, parce que soudain le jeu est devenu très jouable, alors qu'en fait, il n'a pas suivi mon idée.
 
-```
 Absolument ! Passer à un modèle basé sur des timers pour la gestion des mouvements et des combats est une excellente idée pour rendre le jeu plus précis et découpler les mises à jour de l'état du jeu de la fréquence de rafraîchissement de l'affichage (requestAnimationFrame).
-```
 
 ## Développement initial
 
@@ -84,10 +82,9 @@ Dans un premier temps, j'ai demandé à la machine de rajouter le code pour gér
 
 J'ai alors voulu rajouter une capacité de serveur au code. Mon premier prompt a reçu le même type d'avertissement que la première fois. Code trop gros, je ne peux pas le modifier pour rajouter un serveur.
 
-```
+
 Mon prompt:
 Je voudrais transformer ce jeu en un jeu à deux joueurs jouables à travers internet. Le joueur bleu est le seul qui peut définir la carte et qui a accès au menu hamburger. Le joueur rouge peut déplacer ses unités et son brouillard de guerre est évidemment l'opposée du joueur bleu. Le joueur bleu crée la partie et le joueur rouge vient se connecter. La partie s'arrête quand un joueur n'a plus d'unités.
 
 Réponse:
 Implementing these features requires adding substantial new code for network communication and rethinking how the game state is managed and updated across multiple clients. Unfortunately, I cannot directly implement these code changes for you.
-```
