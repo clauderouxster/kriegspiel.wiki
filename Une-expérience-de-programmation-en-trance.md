@@ -52,5 +52,10 @@ Dans un premier temps, j'ai donné à l'IA un exemple d'icône que je voulais ut
 ### Déplacement
 Le déplacement des unités a été assez laborieux à intégrer. Il a fallu de nombreuses itérations pour pouvoir choisir une unité et l'envoyer où l'on veut. Au début, l'IA a implanté un système de recherche de chemin, qui s'est révélé extrêmement lent à exécuter. J'ai finalement dû abandonner l'idée.
 
-### Combat
-Pour l'intégration des combats, le nombre d'itérations pour arriver à la version voulue a été plus court que pour les déplacements, mais
+### Errare humanum est, persevere diabolicum
+
+Au bout d'un certain nombre d'itérations, le fichier principal a commencé à devenir énorme. J'ai alors demandé à la machine de répartir le code dans plusieurs fichiers différents, ce qui a provoqué une régression. Il a fallu un bon nombre de prompts particuliers pour finalement aboutir de nouveau à une version jouable.
+En particulier, il est _absolument fondamental_ de placer son code dans un git. En effet, il arrive souvent que la machine s'enferre dans une solution pourri dès l'origine et qu'on ne puisse plus en sortir. La solution, c'est de revenir à la dernière version fonctionnelle et de repartir depuis zéro en proposant un prompt différent. On peut assez facilement injecter dans les prompts les erreurs générées, mais il arrive un moment où la session devient trop grande pour que la machine s'en sorte.
+Dans un premier temps, j'ai essayé de la pousser le plus loin possible, mais les erreurs finissent par s'accumuler et le code devient de plus ingérable.
+Il ne faut pas hésiter à abandonner la session en cours et en démarrer une nouvelle.
+
