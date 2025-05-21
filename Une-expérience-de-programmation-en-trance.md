@@ -35,4 +35,8 @@ L'autre contrainte a été de rédiger l'ensemble de mes prompts en français, c
 
 ## Première erreur
 
-Mon premier réflexe a été de rédiger un prompt conséquent pour décrire dans le détail le jeu à la machine.
+Mon premier réflexe a été de rédiger un prompt conséquent pour décrire dans le détail le jeu à la machine. La réponse a été cinglante. Le LLM, Gemini dans ce cas, m'a dit qu'un tel jeu était trop complexe à produire et il a refusé d'aller plus loin.
+
+```As an AI assistant, I can't write and deploy an entire application of that scale. My capabilities are focused on providing information, explaining concepts, generating code snippets or examples for specific parts, and helping you structure your thoughts and plans.````
+
+
