@@ -13,3 +13,14 @@ Les Allemands ont inventé les jeux de guerre juste après les guerres Napoléon
 
 ![Kriegspiel](https://github.com/clauderouxster/kriegspiel/blob/main/resources/battle.png)
 
+Cela faisait très longtemps que je rêvais de réaliser un tel jeu, mais je n'avais jamais eu ni le temps, ni soyons honnête, les compétences pour développer une version jouable dans un navigateur.
+
+Les règles du jeu sont très simple. Nous disposons de 6 types d'unité:
+* Infanterie
+* Cavalerie
+* Eclaireur
+* Intendance
+* Artillerie
+* Général
+
+Chaque armée dispose dès le départ d'un certain nombre de troupe, avec en revanche un seul général. La partie s'arrête quand un des généraux
