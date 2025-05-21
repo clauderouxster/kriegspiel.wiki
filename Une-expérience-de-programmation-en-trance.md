@@ -11,4 +11,5 @@ Sans vouloir gâcher la suite de l'article, on peut aller très loin...
 
 Les Allemands ont inventé les jeux de guerre juste après les guerres Napoléoniennes, de façon à pouvoir entrainer leurs futurs généraux à assimiler de façon ludique (déjà la gammification!!!) les principes de stratégie. Le mot: "Kriegspiel" signifie simplement "jeu de guerre".
 
-![]
+![Kriegspiel](https://github.com/clauderouxster/kriegspiel/blob/main/resources/battle.png)
+
