@@ -49,9 +49,6 @@ Puis pas à pas, j'ai commencé à rajouter de nouveaux éléments graphiques. T
 Ensuite, je lui ai demandé de créer les différentes unités. Le LLM a tenté de dessiner avec des ronds et des carrés des approximations de soldats et de chariots. Le résultat était hideux.
 Dans un premier temps, j'ai donné à l'IA un exemple d'icône que je voulais utiliser, mais le résultat était toujours aussi catastrophique. J'ai fini par lui dire que j'avais des fichiers dans un répertoire image et il a mis à jour le code.
 
-### Déplacement
-Le déplacement des unités a été assez laborieux à intégrer. Il a fallu de nombreuses itérations pour pouvoir choisir une unité et l'envoyer où l'on veut. Au début, l'IA a implanté un système de recherche de chemin, qui s'est révélé extrêmement lent à exécuter. J'ai finalement dû abandonner l'idée.
-
 ### Errare humanum est, persevere diabolicum
 
 Au bout d'un certain nombre d'itérations, le fichier principal a commencé à devenir énorme. J'ai alors demandé à la machine de répartir le code dans plusieurs fichiers différents, ce qui a provoqué une régression. Il a fallu un bon nombre de prompts particuliers pour finalement aboutir de nouveau à une version jouable.
