@@ -47,4 +47,9 @@ Ce paragraphe fait partie d'une réponse beaucoup plus élaborée, où la machin
 J'ai donc décidé de procéder différemment. J'ai donc d'abord demandé à la machine de me produire une carte du jeu avec des hexagones, en JavaScript, ce que le LLM s'est empressé de me fournir.
 Puis pas à pas, j'ai commencé à rajouter de nouveaux éléments graphiques. Tout d'abord, j'ai demandé à la machine d'enrichir la carte avec des forêts, des lacs et des montagnes. Le LLM a choisi lui-même la légende des couleurs, qui s'est révélé être à mon goût.
 Ensuite, je lui ai demandé de créer les différentes unités. Le LLM a tenté de dessiner avec des ronds et des carrés des approximations de soldats et de chariots. Le résultat était hideux.
-J'ai donc indiqué au LLM que je disposais de fichiers PNG
+Dans un premier temps, j'ai donné à l'IA un exemple d'icône que je voulais utiliser, mais le résultat était toujours aussi catastrophique. J'ai fini par lui dire que j'avais des fichiers dans un répertoire image et il a mis à jour le code.
+Très rapidement, je me suis retrouvé avec une version dans laquelle je pouvais bouger les unités avec la souris.
+
+### Combat
+Quand j'ai voulu intégrer les combats, je me suis retrouvé face à une nouvelle difficulté. En effet, l'IA avait produit un code dans laquelle, il y avait une boucle unique pour gérer à la fois les déplacements et les combats
+
