@@ -62,4 +62,9 @@ Il ne faut pas hésiter à abandonner la session en cours et en démarrer une no
 L'implantation des combats et des déplacements a été particulièrement fastidieuse. En particulier, la boucle principale dans la fonction _gameLoop_ s'est révélé très lente. J'ai alors proposé à la machine d'implanter les déplacements et les combats sous la forme de fonction asynchrone, ce à quoi le LLM a répondu que c'était une super idée... Mais il ne l'a implantée. Il a juste rajouté un paramètre pour réduire la vérification des combats à un test toutes les 10s.
 Ce qui est intéressant, c'est que j'ai cru qu'il avait implanté le mécanisme de fonctions asynchrones, parce que soudain le jeu est devenu très jouable, alors qu'en fait, il n'a pas suivi mon idée.
 
+```
+Absolument ! Passer à un modèle basé sur des timers pour la gestion des mouvements et des combats est une excellente idée pour rendre le jeu plus précis et découpler les mises à jour de l'état du jeu de la fréquence de rafraîchissement de l'affichage (requestAnimationFrame).
+
+Actuellement, votre gameLoop avance le temps de jeu en fonction du temps réel écoulé entre chaque frame, puis traite le mouvement de toutes les unités et les combats dans le même tick de boucle. Avec une approche asynchrone basée sur des timers, chaque action (prendre un pas, résoudre un round de combat) deviendrait un événement planifié dans le temps.
+```
 
