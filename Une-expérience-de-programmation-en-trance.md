@@ -51,5 +51,5 @@ Dans un premier temps, j'ai donné à l'IA un exemple d'icône que je voulais ut
 Très rapidement, je me suis retrouvé avec une version dans laquelle je pouvais bouger les unités avec la souris.
 
 ### Combat
-Quand j'ai voulu intégrer les combats, je me suis retrouvé face à une nouvelle difficulté. En effet, l'IA avait produit un code dans laquelle, il y avait une boucle unique pour gérer à la fois les déplacements et les combats
+Quand j'ai voulu intégrer les combats, je me suis retrouvé face à une nouvelle difficulté. En effet, l'IA avait produit un code dans laquelle il y avait une boucle unique pour gérer à la fois les déplacements et les combats. 
 
