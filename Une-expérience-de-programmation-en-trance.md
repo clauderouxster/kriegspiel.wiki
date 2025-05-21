@@ -31,7 +31,6 @@ Tout d'abord, je me suis donné une première contrainte simple: je n'ai utilis�
 Au final, je me suis surtout servi de _Gemini 2.5 flash_, le seul avec lequel je pouvais manipuler un projet d'une taille raisonnable. Pour Claude et Grok 3, je m'en suis servi essentiellement pour produire ou modifier certaines fonctions.
 Il est clair en revanche, que lorsque les dimensions du projet dépassent une certaine taille, les modèles commencent à souffrir. En particulier, non seulement l'existence de certaines fonctions leur échappent, mais en plus ils hallucinent l'existence de fonctions dans le code, ce qui pose problème lorsque l'on tente d'appliquer leurs suggestions.
 
-L'autre contrainte a été de rédiger l'ensemble de mes prompts en français, ce qui n'a posé aucun problème particulier. Les modèles frontières en question manipulent la langue de Molière sans aucune difficulté, même si parfois quand on leur donne en entrée des fichiers de code, ils ont tendance parfois à répondre en anglais, plutôt qu'en français.
 
 ## Première erreur
 
@@ -39,4 +38,13 @@ Mon premier réflexe a été de rédiger un prompt conséquent pour décrire dan
 
 ```As an AI assistant, I can't write and deploy an entire application of that scale. My capabilities are focused on providing information, explaining concepts, generating code snippets or examples for specific parts, and helping you structure your thoughts and plans.```
 
+Notons que dans ma première tentative, j'avais rédigé le prompt en anglais, d'où la réponse dans cette langue.
 
+Ce paragraphe fait partie d'une réponse beaucoup plus élaborée, où la machine bien qu'elle refuse de donner le code complet détaille de façon précise un plan pour qu'un utilisateur implante un tel jeu.
+
+## Pas à pas
+
+J'ai donc décidé de procéder différemment. J'ai donc d'abord demandé à la machine de me produire une carte du jeu avec des hexagones, en JavaScript, ce que le LLM s'est empressé de me fournir.
+Puis pas à pas, j'ai commencé à rajouter de nouveaux éléments graphiques. Tout d'abord, j'ai demandé à la machine d'enrichir la carte avec des forêts, des lacs et des montagnes. Le LLM a choisi lui-même la légende des couleurs, qui s'est révélé être à mon goût.
+Ensuite, je lui ai demandé de créer les différentes unités. Le LLM a tenté de dessiner avec des ronds et des carrés des approximations de soldats et de chariots. Le résultat était hideux.
+J'ai donc indiqué au LLM que je disposais de fichiers PNG
