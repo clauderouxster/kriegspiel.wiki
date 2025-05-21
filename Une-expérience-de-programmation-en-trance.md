@@ -35,4 +35,4 @@ L'autre contrainte a été de rédiger l'ensemble de mes prompts en français, c
 
 ## Première erreur
 
-Mon premier réflexe a été de rédiger un prompt conséquent pour
+Mon premier réflexe a été de rédiger un prompt conséquent pour décrire dans le détail le jeu à la machine.
