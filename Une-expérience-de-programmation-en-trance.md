@@ -64,7 +64,22 @@ Ce qui est intéressant, c'est que j'ai cru qu'il avait implanté le mécanisme 
 
 ```
 Absolument ! Passer à un modèle basé sur des timers pour la gestion des mouvements et des combats est une excellente idée pour rendre le jeu plus précis et découpler les mises à jour de l'état du jeu de la fréquence de rafraîchissement de l'affichage (requestAnimationFrame).
-
-Actuellement, votre gameLoop avance le temps de jeu en fonction du temps réel écoulé entre chaque frame, puis traite le mouvement de toutes les unités et les combats dans le même tick de boucle. Avec une approche asynchrone basée sur des timers, chaque action (prendre un pas, résoudre un round de combat) deviendrait un événement planifié dans le temps.
 ```
+
+## Développement initial
+
+Finalement, j'ai pu dans un premier temps développer une première version qui offrait les choses suivantes:
+* une carte avec des hexagones
+* une variation dans les couleurs pour refléter le terrain
+* des unités diverses appartenant à deux armées différentes, identifiées par un rond de couleur
+* des mécanismes de déplacement
+* une mécanique de combat
+
+J'ai aussi dû abandonner certaines décisions de la machine, comme par exemple la recherche du meilleure chemin pour une unité, ce qui avait parfois pour effet de lancer des boucles infinies. Pour éviter de passer trop de temps, j'ai ramené le déplacement à un mouvement case par case, où la décision devient locale aux cases autour de l'unité en question.
+
+En revanche, je me suis retrouvé avec une mécanique de combat trop compliquée.
+
+### Serveur
+
+J'ai alors voulu rajouter une capacité de serveur au code. Mon premier prompt a reçu le même type d'avertissement que la première fois. Code trop gros, je ne peux pas le modifier pour rajouter un serveur.
 
