@@ -23,4 +23,16 @@ Les règles du jeu sont très simple. Nous disposons de 6 types d'unité:
 * Artillerie
 * Général
 
-Chaque armée dispose dès le départ d'un certain nombre de troupe, avec en revanche un seul général. La partie s'arrête quand un des généraux
+Chaque armée dispose d'un général et d'un nombre plus ou moins important de troupe. Le but du jeu est de tuer le général adverse.
+
+## Le choix des LLM
+
+Tout d'abord, je me suis donné une première contrainte simple: je n'ai utilisé que les versions gratuites des LLM suivants: Grok 3, Claude et Gemini, ce qui réduit à la fois le nombre de tokens que l'on peut produire, mais aussi le type de modèle que l'on peut utiliser.
+Au final, je me suis surtout servi de _Gemini 2.5 flash_, le seul avec lequel je pouvais manipuler un projet d'une taille raisonnable. Pour Claude et Grok 3, je m'en suis servi essentiellement pour produire ou modifier certaines fonctions.
+Il est clair en revanche, que lorsque les dimensions du projet dépassent une certaine taille, les modèles commencent à souffrir. En particulier, non seulement l'existence de certaines fonctions leur échappent, mais en plus ils hallucinent l'existence de fonctions dans le code, ce qui pose problème lorsque l'on tente d'appliquer leurs suggestions.
+
+L'autre contrainte a été de rédiger l'ensemble de mes prompts en français, ce qui n'a posé aucun problème particulier. Les modèles frontières en question manipulent la langue de Molière sans aucune difficulté, même si parfois quand on leur donne en entrée des fichiers de code, ils ont tendance parfois à répondre en anglais, plutôt qu'en français.
+
+## Première erreur
+
+Mon premier réflexe a été de rédiger un prompt conséquent pour
