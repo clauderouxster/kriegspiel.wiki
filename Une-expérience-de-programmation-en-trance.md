@@ -80,6 +80,14 @@ J'ai aussi dû abandonner certaines décisions de la machine, comme par exemple 
 En revanche, je me suis retrouvé avec une mécanique de combat trop compliquée.
 
 ### Serveur
+Dans un premier temps, j'ai demandé à la machine de rajouter le code pour gérer un brouillard de guerre, et j'ai été absolument bluffé par le résultat. La modification a marché du premier coup.
 
 J'ai alors voulu rajouter une capacité de serveur au code. Mon premier prompt a reçu le même type d'avertissement que la première fois. Code trop gros, je ne peux pas le modifier pour rajouter un serveur.
 
+```
+Mon prompt:
+Je voudrais transformer ce jeu en un jeu à deux joueurs jouables à travers internet. Le joueur bleu est le seul qui peut définir la carte et qui a accès au menu hamburger. Le joueur rouge peut déplacer ses unités et son brouillard de guerre est évidemment l'opposée du joueur bleu. Le joueur bleu crée la partie et le joueur rouge vient se connecter. La partie s'arrête quand un joueur n'a plus d'unités.
+
+Réponse:
+Implementing these features requires adding substantial new code for network communication and rethinking how the game state is managed and updated across multiple clients. Unfortunately, I cannot directly implement these code changes for you.
+```
