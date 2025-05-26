@@ -36,7 +36,7 @@ Il est clair en revanche, que lorsque les dimensions du projet dépassent une ce
 
 Mon premier réflexe a été de rédiger un prompt conséquent pour décrire dans le détail le jeu à la machine. La réponse a été cinglante. Le LLM, Gemini dans ce cas, m'a dit qu'un tel jeu était trop complexe à produire et il a refusé d'aller plus loin.
 
-```As an AI assistant, I can't write and deploy an entire application of that scale. My capabilities are focused on providing information, explaining concepts, generating code snippets or examples for specific parts, and helping you structure your thoughts and plans.```
+*As an AI assistant, I can't write and deploy an entire application of that scale. My capabilities are focused on providing information, explaining concepts, generating code snippets or examples for specific parts, and helping you structure your thoughts and plans.*
 
 Notons que dans ma première tentative, j'avais rédigé le prompt en anglais, d'où la réponse dans cette langue.
 
@@ -84,10 +84,10 @@ Dans un premier temps, j'ai demandé à la machine de rajouter le code pour gér
 J'ai alors voulu rajouter une capacité de serveur au code. Mon premier prompt a reçu le même type d'avertissement que la première fois. Code trop gros, je ne peux pas le modifier pour rajouter un serveur.
 
 
-Mon prompt:
+**Mon prompt:**
 *Je voudrais transformer ce jeu en un jeu à deux joueurs jouables à travers internet. Le joueur bleu est le seul qui peut définir la carte et qui a accès au menu hamburger. Le joueur rouge peut déplacer ses unités et son brouillard de guerre est évidemment l'opposée du joueur bleu. Le joueur bleu crée la partie et le joueur rouge vient se connecter. La partie s'arrête quand un joueur n'a plus d'unités.*
 
-Réponse:
+**Réponse:**
 *Implementing these features requires adding substantial new code for network communication and rethinking how the game state is managed and updated across multiple clients. Unfortunately, I cannot directly implement these code changes for you.*
 
 Tout d'abord la réponse en anglais m'a un peu surpris, avant de me rendre compte que le problème venait de ce que le prompt en français était noyé dans un code massivement en anglais.
@@ -101,4 +101,6 @@ Il m'a fallu de nouveau contourner le problème, en relançant une nouvelle sess
 4. *Chacun joue alors en local sur sa machine, sauf que la version qu'utilise le joueur rouge est centré sur les joueurs rouges.*
 5. *Les mouvements de chacun des joueurs sont échangés par le serveur.*
 6. *Les combats sont tous traités par le client du joueur bleu.*
+
+Et cette fois-ci, le modèle a non seulement produit un ficher: `server.js` mais il aussi proposer des modifications à apporter aux principaux fichiers du jeu.
 
