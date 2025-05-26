@@ -46,7 +46,7 @@ Mon premier réflexe fut de rédiger un prompt conséquent décrivant le jeu dan
 
 Notons que dans cette première tentative, j'avais rédigé le prompt en anglais, d'où la réponse dans cette langue.
 
-Ce paragraphe faisait partie d'une réponse beaucoup plus élaborée où la machine, bien qu'elle refuse de fournir le code complet, détaillait de façon précise un plan permettant à un utilisateur d'implémenter un tel jeu.
+Ce paragraphe faisait partie d'une réponse beaucoup plus élaborée où la machine, bien qu'elle refusât de fournir le code complet, détaillait de façon précise un plan permettant à un utilisateur d'implémenter un tel jeu.
 
 ## L'approche incrémentale
 
