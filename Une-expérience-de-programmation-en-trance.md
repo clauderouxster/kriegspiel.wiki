@@ -102,5 +102,5 @@ Il m'a fallu de nouveau contourner le problème, en relançant une nouvelle sess
 5. *Les mouvements de chacun des joueurs sont échangés par le serveur.*
 6. *Les combats sont tous traités par le client du joueur bleu.*
 
-Et cette fois-ci, le modèle a non seulement produit un ficher: `server.js` mais il aussi proposer des modifications à apporter aux principaux fichiers du jeu.
+Et cette fois-ci, le modèle a non seulement produit un ficher: `server.js` mais il  aussi proposé des modifications à apporter aux principaux fichiers du jeu.
 
