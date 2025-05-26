@@ -139,7 +139,7 @@ Dans tous les cas, une bonne connaissance de l'informatique devient nécessaire.
 
 Plus la granularité est faible, plus les risques de perdre son "aiguille dans la botte de foin" augmentent. Il arrive un moment où demander une amélioration d'un code existant s'apparente à un pari risqué. On finit par utiliser l'option d'abandon du fichier en cours de GitHub de plus en plus souvent.
 
-Finalement, la meilleure parade consiste à générer du code spécialisé que l'on insère manuellement dans le projet. Et là... ne pas avoir de connaissances en programmation rend la tâche particulièrement compliquée. Le modèle a beau expliquer ligne par ligne les modifications à apporter, si l'on ne comprend pas les instructions à suivre, poursuivre devient problématique.
+Finalement, la meilleure parade consiste à générer du code spécialisé que l'on insère manuellement dans le projet. Et là... ne pas avoir de connaissances en programmation rend la tâche particulièrement compliquée. Le modèle a beau expliquer ligne par ligne les modifications à apporter, si l'on ne comprend pas les instructions à suivre, continuer devient problématique.
 
 # Conclusion
 
