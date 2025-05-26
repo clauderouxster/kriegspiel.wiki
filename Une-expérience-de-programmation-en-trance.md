@@ -128,7 +128,7 @@ Par exemple, le dessin de la carte était assuré par la primitive `drawMapAndUn
 
 ### La nécessité de connaître la programmation
 
-Autant le LLM m'a permis de créer la plupart des mécanismes du code, autant arrivé à une certaine taille de projet, la nécessité de comprendre la programmation est devenue fondamentale. En effet, passé une certaine taille, l'effet "aiguille dans une botte de foin" s'estompe au point que le modèle n'arrive plus à identifier correctement la logique interne du code.
+Autant le LLM m'a permis de créer la plupart des mécanismes du jeu, autant arrivé à une certaine taille de projet, la nécessité de comprendre la programmation est devenue fondamentale. En effet, passé une certaine taille, l'effet "aiguille dans une botte de foin" s'estompe au point que le modèle n'arrive plus à identifier correctement la logique interne du code.
 
 Par exemple, j'ai tenté à plusieurs reprises de lui faire modifier la mécanique des combats, mais ses propositions tombaient à plat. J'ai finalement décidé de les modifier moi-même. Cependant, le LLM reste utile dans ce cas précis : il suffit de lui demander d'afficher les lignes de code correspondant à ce calcul ainsi que d'expliquer la logique sous-jacente.
 
