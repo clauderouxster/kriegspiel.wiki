@@ -36,7 +36,7 @@ Je me suis d'abord imposé une contrainte simple : n'utiliser que les versions g
 
 Au final, je me suis principalement servi de *Gemini 2.0 Flash*, le seul avec lequel je pouvais manipuler un projet d'une taille raisonnable. Pour Claude et Grok 3, je les ai utilisés essentiellement pour produire ou modifier certaines fonctions spécifiques.
 
-Il devient évident qu'une fois les dimensions du projet dépassant une certaine taille, les modèles commencent à montrer leurs limites. Non seulement l'existence de certaines fonctions leur échappe, mais ils hallucinent également l'existence de fonctions dans le code, ce qui pose problème lors de l'application de leurs suggestions.
+En revanche, il devient vite évident qu'une fois les dimensions du projet dépassant une certaine taille, les modèles commencent à montrer leurs limites. 
 
 ## Première erreur : l'approche monolithique
 
