@@ -1,5 +1,7 @@
 # La programmation en trance
 
+[English Version](https://github.com/clauderouxster/kriegspiel/wiki/A-Vibe%E2%80%90Coding-Experience)
+
 Je suis un utilisateur des premiers jours des LLM, depuis 2022 pour être exact. J'ai découvert la puissance des grands modèles de langue en lisant l'article "Inner Monolog" qui utilisait l'un des premiers modèles *éduqués* d'OpenAI : **Instruct-GPT**.
 
 Je dois dire que j'ai immédiatement été impressionné par les capacités, pourtant très sommaires à l'époque, de ce système. Je m'en suis servi rapidement pour produire du code, plus ou moins sophistiqué, avec plus ou moins de bonheur. Cependant, je n'avais jamais tenté de construire une application complète en partant de zéro.
