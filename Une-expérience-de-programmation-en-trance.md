@@ -83,9 +83,8 @@ J'ai finalement pu développer une première version offrant les fonctionnalité
 - Des mécanismes de déplacement
 - Une mécanique de combat
 
-J'ai également dû abandonner certaines décisions de la machine, comme la recherche du meilleur chemin pour une unité, qui avait parfois pour effet de lancer des boucles infinies. Pour éviter de perdre trop de temps, j'ai simplifié le déplacement en mouvement case par case, où la décision devient locale aux cases environnant l'unité concernée.
+La mécanique de combat s'est avéré trop complexe et dans un premier temps, j'ai préféré la laisser telle quelle. En revanche, J'ai abandonné certaines décisions de la machine, comme la recherche du meilleur chemin pour une unité, qui avait parfois pour effet de lancer des boucles infinies. Pour éviter de perdre trop de temps, j'ai simplifié le déplacement en mouvement case par case, où la décision devient locale aux cases environnant l'unité concernée.
 
-En revanche, je me suis retrouvé avec une mécanique de combat trop complexe.
 
 ### Brouillard de guerre et mode réseau
 
