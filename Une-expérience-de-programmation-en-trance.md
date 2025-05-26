@@ -28,6 +28,8 @@ Les règles du jeu sont relativement simples. Nous disposons de six types d'unit
 
 Chaque armée dispose d'un général et d'un nombre variable de troupes. L'objectif du jeu est d'éliminer le général adverse.
 
+Vous pouvez retrouver le code de ce jeu en [cliquant ici](https://github.com/clauderouxster/kriegspiel).
+
 ## Le choix des LLM
 
 Je me suis d'abord imposé une contrainte simple : n'utiliser que les versions gratuites des LLM suivants : Grok 3, Claude et Gemini. Cette limitation réduit à la fois le nombre de tokens disponibles et restreint le type de modèle accessible.
