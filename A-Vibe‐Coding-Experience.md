@@ -2,7 +2,7 @@
 
 [Version française](https://github.com/clauderouxster/kriegspiel/wiki/Une-exp%C3%A9rience-de-programmation-en-trance)
 
-I’ve been an early adopter of large language models (LLMs) since 2022, to be precise. I discovered the power of large language models while reading the article "Inner Monolog," which utilized one of OpenAI’s first *trained* models: **Instruct-GPT**.
+I’ve been an early adopter of large language models (LLMs) since 2022, to be precise. I discovered the power of large language models while reading the article "Inner Monolog," which utilized one of OpenAI’s first *instructed* models: **Instruct-GPT**.
 
 I must say, I was immediately impressed by the capabilities, however rudimentary at the time, of this system. I quickly started using it to generate code, ranging from simple to somewhat sophisticated, with varying degrees of success. However, I had never attempted to build a complete application from scratch.
 
