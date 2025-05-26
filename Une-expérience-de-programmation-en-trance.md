@@ -104,3 +104,16 @@ Il m'a fallu de nouveau contourner le problème, en relançant une nouvelle sess
 
 Et cette fois-ci, le modèle a non seulement produit un ficher: `server.js` mais il  aussi proposé des modifications à apporter aux principaux fichiers du jeu.
 
+## Poids des fichiers
+
+L'ajout d'un mode serveur s'est traduit par un alourdissement considérable du code, et les performances du modèle de langue ont commencé à décroitre de façon notable. Il m'a fallu alors me pencher vraiment sur le code, pour essayer d'identifier à l'avance les endroits où le code allait devoir changer pour intégrer mes nouvelles modifications. Mais comme certains fichiers avaient pris beaucoup d'embonpoint, la regénération a commencé à prendre beaucoup trop de temps. Je me alors heurté à un problème bête, régulièrement la machine ne générait qu'une partie du code en plaçant des messages aux endroits où le code n'avait pas subi de modification. Il fallait soit exiger que le code soit entièrement généré, ce qui prenait du temps, soit effectuer les modifications à la main. 
+
+### Hallucinations
+Je me suis alors à travailler fonction par fonction. Je continuais de donner le fichier qui contenait le code en entrée, mais je demandais à la machine de ne me fournir que les parties modifiées. Ce qui a entrainé un nouveau problème étrange. Le code s'est mis à halluciner des fonctions absentes dans le code. Par exemple, le dessin de la carte était assuré par la primitive: drawMapAndUnits, mais il utilisait systématique la méthode `drawGame` qui n'existait pas le fichier. 
+En revanche, il faut noter que le plus souvent les fonctions, après correction, correspondaient à ce qui était demandé.
+
+### Connaitre la programmation
+
+Autant le LLM m'a permis de créer la plupart des mécanismes du code, autant arrivé à une certaine de projet, la nécessité de comprendre la programmation est devenue fondamentale. En effet, passer une certaine taille, l'effet `aiguille dans une botte de foin` s'estompe au point que le modèle n'arrive plus
+
+
