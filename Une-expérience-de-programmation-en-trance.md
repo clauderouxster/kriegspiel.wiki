@@ -89,3 +89,15 @@ Mon prompt:
 
 Réponse:
 *Implementing these features requires adding substantial new code for network communication and rethinking how the game state is managed and updated across multiple clients. Unfortunately, I cannot directly implement these code changes for you.*
+
+Tout d'abord la réponse en anglais m'a un peu surpris, avant de me rendre compte que le problème venait de ce que le prompt en français était noyé dans un code massivement en anglais.
+Il m'a fallu de nouveau contourner le problème, en relançant une nouvelle session, cette fois avec un prompt beaucoup plus directif. Il faut d'ailleurs noter que la planification proposée par le modèle au prompt précédent, m'a permis de rédiger une invite bien plus précise:
+
+*Je voudrais pouvoir jouer à travers un réseau internet avec un autre joueur. Voici comment je veux procéder:
+a) Le serveur sera géré via node.js
+b) Le joueur bleu lance le jeu.
+c) Le joueur rouge reçoit alors le JSON qui correspond à la partie en cours
+d) Chacun joue alors en local sur sa machine, sauf que la version qu'utilise le joueur rouge est centré sur les joueurs rouges.
+e) Les mouvements de chacun des joueurs sont échangés par le serveur.
+f) Les combats sont tous traités par le client du joueur bleu.*
+
