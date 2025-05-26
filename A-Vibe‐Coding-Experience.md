@@ -85,7 +85,7 @@ I eventually managed to develop a first version with the following features:
 - Movement mechanics
 - Combat mechanics
 
-The combat mechanics proved too complex, and initially, I chose to leave them as they were. However, I abandoned some of the machine’s decisions, such as pathfinding for units, which sometimes caused infinite loops. To save time, I simplified movement to a case-by-case basis, where decisions are local to the surrounding tiles of the unit in question.
+The combat mechanics proved too complex, and initially, I chose to leave it as it was. However, I abandoned some of the machine’s decisions, such as pathfinding for units, which sometimes caused infinite loops. To save time, I simplified movement to a case-by-case basis, where decisions are local to the surrounding tiles of the unit in question.
 
 ### Fog of War and Network Mode
 
@@ -98,8 +98,6 @@ I then wanted to add server capabilities to the code. My first prompt received t
 
 **Response:**
 *"Implementing these features requires adding substantial new code for network communication and rethinking how the game state is managed and updated across multiple clients. Unfortunately, I cannot directly implement these code changes for you."*
-
-The response in English surprised me at first, until I realized the issue stemmed from my French prompt being buried in overwhelmingly English code.
 
 I had to work around the problem by starting a new session, this time with a much more directive prompt. The planning proposed by the model in the previous prompt allowed me to write a much more precise request:
 
