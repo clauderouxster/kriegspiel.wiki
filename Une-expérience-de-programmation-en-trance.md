@@ -1,3 +1,5 @@
+# La programmation en trance
+
 Je suis un utilisateur des premiers jours des LLM, depuis 2022 pour être exact. J'ai découvert la puissance des grands modèles de langue en lisant l'article: "inner monolog" qui utilisait l'un des premiers modèles _éduqués_ d'OpenAI: **Instruct-GPT.**
 
 Je dois dire que j'ai tout de suite été bluffé par les capacités, pourtant très sommaire à l'époque, de ce système et je m'en suis servi très vite pour produire du code, plus ou moins sophistiqué, avec plus ou moins de bonheur.
@@ -123,4 +125,12 @@ De cette façon, on peut immédiatement identifier les parties à modifier et on
 2. Soit on les modifie soi-même.
 3. On lui propose une modification et on lui demande de l'appliquer.
 
-Dans tous les cas de figure, une bonne connaissance de l'informatique devient nécessaire. On ne 
+Dans tous les cas de figure, une bonne connaissance de l'informatique devient nécessaire. Le paradoxe est le suivant: Plus le projet est gros plus la granularité des modifications est fine. On commence par travailler avec l'ensemble du projet en mémoire et on finit par travailler fonction par fonction, variables globales par variables globales.
+
+Et plus, la granularité est faible, plus les risques de perdre _son aiguille dans la botte de foin_ augmente. 
+
+Il arrive un moment où demander une amélioration d'un code existant s'apparente à un pari risqué. On finit par utiliser l'option d'abandon du fichier en cours de GitHub de plus en plus souvent. Finalement, la meilleure parade revient à générer du code spécialisé que l'on insère à la main dans notre projet. Et là... N'avoir aucune connaissance de la programmation rend la tâche particulièrement compliquée. Le modèle a beau expliquer ligne par ligne, les modifications à apporter, si l'on ne comprend pas les instructions à suivre, ça devient un poil compliqué de poursuivre.
+
+# Conclusion
+
+J'ai pu produire la majeure partie de mon code avec l'aide d'un LLM, en particulier les parties les plus importantes, celles pour lesquelles je n'avais aucune compétence en JavaScript. Mais, plus j'avançais dans le projet, plus le besoin d'effectuer des corrections mineures prenaient de l'importance pour peaufiner le fonctionnement de mon jeu, plus les LLM s'avéraient limités pour aller au-delà d'une certaine qualité.
