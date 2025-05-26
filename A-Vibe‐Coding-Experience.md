@@ -46,8 +46,6 @@ My initial reflex was to write a detailed prompt describing the game in its enti
 
 *"As an AI assistant, I can’t write and deploy an entire application of that scale. My capabilities are focused on providing information, explaining concepts, generating code snippets or examples for specific parts, and helping you structure your thoughts and plans."*
 
-Note that in this first attempt, I had written the prompt in English, hence the response in that language.
-
 This paragraph was part of a much more elaborate response where the machine, while refusing to provide the complete code, detailed a precise plan to allow a user to implement such a game.
 
 ## The Incremental Approach
