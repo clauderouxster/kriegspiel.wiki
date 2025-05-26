@@ -1,7 +1,7 @@
 Je suis un utilisateur des premiers jours des LLM, depuis 2022 pour être exact. J'ai découvert la puissance des grands modèles de langue en lisant l'article: "inner monolog" qui utilisait l'un des premiers modèles _éduqués_ d'OpenAI: **Instruct-GPT.**
 
 Je dois dire que j'ai tout de suite été bluffé par les capacités, pourtant très sommaire à l'époque, de ce système et je m'en suis servi très vite pour produire du code, plus ou moins sophistiqué, avec plus ou moins de bonheur.
-Mais, je n'avais jamais essayé de construire une application complète en partant de zéro. Bien que je sois un programmeur chevronné, j'ai dû manipuler près d'une vingtaine de langages de programmation dans ma vie dont certains que j'ai moi-même créé, je n'ai qu'une connaissance très sommaire de JavaScript... Très sommaire. Je me suis surtout confronté à ce langage cette année, en 2025, dans le cadre d'un autre projet, lui aussi produit avec l'aide d'un LMM, mais dont les dimensions sont beaucoup plus modestes.
+Mais, je n'avais jamais essayé de construire une application complète en partant de zéro. Bien que je sois un programmeur chevronné, j'ai dû manipuler près d'une vingtaine de langages de programmation dans ma vie dont certains que j'ai moi-même créé, je n'ai qu'une connaissance très sommaire de JavaScript... Très sommaire. Je me suis surtout confronté à ce langage cette année, en 2025, dans le cadre d'un autre projet, lui aussi produit avec l'aide d'un LMM, mais dont les dimensions étaient beaucoup plus modestes.
 
 Par conséquent, démarrer un projet d'envergure en JavaScript, était l'occasion de découvrir les forces et les faiblesses de la génération de code en trance, de faire du _vibe-coding._ L'idée était de vérifier jusqu'à quel point quelqu'un sans expérience en programmation pouvait aller.
 
@@ -59,10 +59,11 @@ Il ne faut pas hésiter à abandonner la session en cours et en démarrer une no
 
 ### Décisions
 
-L'implantation des combats et des déplacements a été particulièrement fastidieuse. En particulier, la boucle principale dans la fonction _gameLoop_ s'est révélé très lente. J'ai alors proposé à la machine d'implanter les déplacements et les combats sous la forme de fonction asynchrone, ce à quoi le LLM a répondu que c'était une super idée... Mais il ne l'a implantée. Il a juste rajouté un paramètre pour réduire la vérification des combats à un test toutes les 10s.
-Ce qui est intéressant, c'est que j'ai cru qu'il avait implanté le mécanisme de fonctions asynchrones, parce que soudain le jeu est devenu très jouable, alors qu'en fait, il n'a pas suivi mon idée.
+L'implantation des combats et des déplacements a été particulièrement fastidieuse. En particulier, la boucle principale dans la fonction _gameLoop_ s'est révélé très lente. J'ai alors proposé à la machine d'implanter les déplacements et les combats sous la forme de fonction asynchrone, ce à quoi le LLM a répondu que c'était une super idée... Mais il ne l'a pas implantée. Il a juste rajouté un paramètre pour réduire la vérification des combats à un test toutes les 10s.
+Ce qui est intéressant, c'est que j'ai cru qu'il avait implanté le mécanisme de fonctions asynchrones, parce que soudain le jeu est devenu très jouable, alors qu'en fait, il n'a pas suivi mon idée:
 
-Absolument ! Passer à un modèle basé sur des timers pour la gestion des mouvements et des combats est une excellente idée pour rendre le jeu plus précis et découpler les mises à jour de l'état du jeu de la fréquence de rafraîchissement de l'affichage (requestAnimationFrame).
+Gemini 3.5:
+*Absolument ! Passer à un modèle basé sur des timers pour la gestion des mouvements et des combats est une excellente idée pour rendre le jeu plus précis et découpler les mises à jour de l'état du jeu de la fréquence de rafraîchissement de l'affichage (requestAnimationFrame).*
 
 ## Développement initial
 
@@ -77,14 +78,14 @@ J'ai aussi dû abandonner certaines décisions de la machine, comme par exemple 
 
 En revanche, je me suis retrouvé avec une mécanique de combat trop compliquée.
 
-### Serveur
+### Brouillard de guerre et serveur
 Dans un premier temps, j'ai demandé à la machine de rajouter le code pour gérer un brouillard de guerre, et j'ai été absolument bluffé par le résultat. La modification a marché du premier coup.
 
 J'ai alors voulu rajouter une capacité de serveur au code. Mon premier prompt a reçu le même type d'avertissement que la première fois. Code trop gros, je ne peux pas le modifier pour rajouter un serveur.
 
 
 Mon prompt:
-Je voudrais transformer ce jeu en un jeu à deux joueurs jouables à travers internet. Le joueur bleu est le seul qui peut définir la carte et qui a accès au menu hamburger. Le joueur rouge peut déplacer ses unités et son brouillard de guerre est évidemment l'opposée du joueur bleu. Le joueur bleu crée la partie et le joueur rouge vient se connecter. La partie s'arrête quand un joueur n'a plus d'unités.
+*Je voudrais transformer ce jeu en un jeu à deux joueurs jouables à travers internet. Le joueur bleu est le seul qui peut définir la carte et qui a accès au menu hamburger. Le joueur rouge peut déplacer ses unités et son brouillard de guerre est évidemment l'opposée du joueur bleu. Le joueur bleu crée la partie et le joueur rouge vient se connecter. La partie s'arrête quand un joueur n'a plus d'unités.*
 
 Réponse:
-Implementing these features requires adding substantial new code for network communication and rethinking how the game state is managed and updated across multiple clients. Unfortunately, I cannot directly implement these code changes for you.
+*Implementing these features requires adding substantial new code for network communication and rethinking how the game state is managed and updated across multiple clients. Unfortunately, I cannot directly implement these code changes for you.*
