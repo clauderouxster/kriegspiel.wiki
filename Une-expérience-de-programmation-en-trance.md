@@ -114,6 +114,13 @@ En revanche, il faut noter que le plus souvent les fonctions, après correction,
 
 ### Connaitre la programmation
 
-Autant le LLM m'a permis de créer la plupart des mécanismes du code, autant arrivé à une certaine de projet, la nécessité de comprendre la programmation est devenue fondamentale. En effet, passer une certaine taille, l'effet `aiguille dans une botte de foin` s'estompe au point que le modèle n'arrive plus
+Autant le LLM m'a permis de créer la plupart des mécanismes du code, autant arrivé à une certaine de projet, la nécessité de comprendre la programmation est devenue fondamentale. En effet, passer une certaine taille, l'effet `aiguille dans une botte de foin` s'estompe au point que le modèle n'arrive plus à identifier correctement la logique interne du code.
 
+Par exemple, j'ai tenté à plusieurs reprises de lui faire modifier la mécanique des combats, mais ses propositions tombaient à plat. J'ai finalement décidé de les modifier moi-même. Cependant, le LLM reste utile dans ce cas précis. En effet, il suffit de lui demander dans un premier temps d'afficher les lignes de code qui correspondent à ce calcul, ainsi que d'expliquer la logique sous-jacente.
 
+De cette façon, on peut immédiatement identifier les parties à modifier et on peut alors procéder de plusieurs façons complémentaires:
+1. Soit l'on extrait les lignes en question et on demande au modèle de les modifier.
+2. Soit on les modifie soi-même.
+3. On lui propose une modification et on lui demande de l'appliquer.
+
+Dans tous les cas de figure, une bonne connaissance de l'informatique devient nécessaire. On ne 
