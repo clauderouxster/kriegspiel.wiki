@@ -134,3 +134,6 @@ Il arrive un moment où demander une amélioration d'un code existant s'apparent
 # Conclusion
 
 J'ai pu produire la majeure partie de mon code avec l'aide d'un LLM, en particulier les parties les plus importantes, celles pour lesquelles je n'avais aucune compétence en JavaScript. Mais, plus j'avançais dans le projet, plus le besoin d'effectuer des corrections mineures prenaient de l'importance pour peaufiner le fonctionnement de mon jeu, plus les LLM s'avéraient limités pour aller au-delà d'une certaine qualité.
+En revanche, le code généré par le modèle s'est avéré suffisamment riche et bien construit pour que je puisse prendre la main en fin de projet pour finaliser certains aspects du jeu que je n'arrivais pas à faire produire directement par le modèle.
+Il est possible que les LLM finissent par maitriser d'énormes projets, mais pour le moment, on voit qu'ils souffrent dès que les 5,000 lignes de code sont atteintes ou dépassées. Pourtant, pour démarrer un projet, ils sont parfait. Ils permettent très rapidement de poser les fondations de notre code et ensuite on assez facilement se plonger le programme pour ajouter nos modifications. Le LLM peut même nous aider à comprendre les parties du code à modifier.
+
